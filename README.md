@@ -20,11 +20,11 @@
   <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-91B9E1?style=flat-square&logo=python&logoColor=172536">
   <img alt="Training stages" src="https://img.shields.io/badge/Training-SFT%20%7C%20RVPG-F3C44E?style=flat-square&labelColor=172536">
   <img alt="Structured outputs" src="https://img.shields.io/badge/Output-Verdict%20%7C%20Reason%20%7C%20Regions-F47F76?style=flat-square&labelColor=172536">
-  <img alt="Anonymous model weights" src="https://img.shields.io/badge/Weights-Anonymous%20HF-D7D9DB?style=flat-square&labelColor=172536">
+  <img alt="Model weights" src="https://img.shields.io/badge/Weights-Hugging%20Face-D7D9DB?style=flat-square&labelColor=172536">
 </p>
 
 > [!NOTE]
-> Configuration templates keep model identifiers, data locations, and experiment values open. The anonymous checkpoint link will be activated with the model release.
+> This repository contains the CodeVerifier training code. Model checkpoints are released through the Hugging Face repository below.
 
 ## 🌐 Why CodeVerifier?
 
@@ -115,13 +115,11 @@ The Swift adapter connects rollout outputs to the CodeVerifier scorer and constr
 
 ## 📦 Model weights
 
-The anonymous Hugging Face location is reserved at:
+The released checkpoints are available at:
 
-```text
-https://huggingface.co/<anonymous-organization>/<anonymous-model>
-```
+https://huggingface.co/MichaelErchi/CodeVerifier
 
-The checkpoint will follow the Hugging Face Transformers layout. Local training accepts either a hub identifier or a downloaded model directory through `--model`.
+The checkpoints follow the Hugging Face Transformers layout. Local training accepts either a hub identifier or a downloaded model directory through `--model`.
 
 ## 🏗️ Repository map
 

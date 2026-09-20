@@ -1,9 +1,7 @@
 # Model weights
 
-Anonymous Hugging Face repository placeholder:
+The released checkpoints are available at:
 
-```text
-https://huggingface.co/<anonymous-organization>/<anonymous-model>
-```
+https://huggingface.co/MichaelErchi/CodeVerifier
 
-Replace this placeholder with the anonymous model repository when it is available. For local training, pass the downloaded model directory through `--model`.
+For local training, pass the downloaded model directory through `--model`.
